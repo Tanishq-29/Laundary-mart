@@ -1,0 +1,66 @@
+<svg width="500" height="500" viewBox="40 220 470 290" xmlns="http://www.w3.org/2000/svg" stroke="#111111" stroke-width="3">
+
+  <!-- Bottom Plate -->
+  <rect x="16" y="490" width="446" height="20" rx="10" fill="#b7b0ba"/>
+
+  <!-- Plate Shadow -->
+  <rect x="70" y="490" width="370" height="20" rx="10" fill="#a39ca8"/>
+
+  <!-- Iron Main Body -->
+  <path d="M50 455
+           Q170 250 430 243
+           Q442 243 447 255
+           L500 455
+           Z"
+        fill="#eddc7a"/>
+
+  <!-- Yellow Highlight -->
+  <path d="M102 455
+           Q198 300 398 272
+           Q422 269 437 284
+           L474 430
+           Q478 445 463 448
+           L102 448
+           Z"
+        fill="#ffe33a"/>
+
+  <!-- Black Handle -->
+  <path d="M255 410
+           Q212 410 203 375
+           Q192 326 249 297
+           Q330 253 404 280
+           Q420 286 424 304
+           L440 380
+           Q445 404 421 406
+           Z"
+        fill="#000000"/>
+
+  <!-- Handle Opening -->
+  <path d="M287 391
+           Q243 391 233 360
+           Q223 326 267 303
+           Q327 272 387 288
+           Q404 293 408 311
+           L421 367
+           Q425 387 407 389
+           Z"
+        fill="#111111"/>
+
+  <!-- Iron Indicator -->
+  <rect x="288" y="382" width="68" height="18" fill="#b7b0ba"/>
+
+  <!-- Front Curve -->
+  <path d="M414 455
+           Q430 415 472 415
+           L500 415
+           L500 455
+           Z"
+        fill="#ffe33a"
+        stroke="#111111"
+        stroke-width="3"/>
+
+  <!-- Small Shine -->
+  <circle cx="113" cy="340" r="10" fill="#b7b0ba"/>
+  <circle cx="458" cy="235" r="8" fill="#b7b0ba"/>
+
+</svg>

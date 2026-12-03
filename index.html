@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment2</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+
+                <div class="logo">
+                    <h2>Logo</h2>
+                </div>
+
+                <ul class="nav-links">
+                    <li><a class="link" href="#home">Home</a></li>
+                    <li><a class="link" href="#services">Services</a></li>
+                    <li><a class="link" href="#about">About Us</a></li>
+                    <li><a class="link" href="#contact">Contact Us</a></li>
+                </ul>
+
+                <span class="username">Username</span>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+
+        <section class="hero" id="home">
+            <div class="container">
+                <div class="hero-contents">
+
+                    <div class="left_hero">
+
+                        <div class="hero-text">
+                            <h2>Revitalize Your Clothes with Expert <span class="highlight">Laundry Services!</span>
+                            </h2>
+                            <p>From premium dry cleaning to swift wash and fold, we deliver care and convenience.
+                                Schedule a
+                                pickup and rediscover the freshness of your clothes today!</p>
+                        </div>
+
+                        <div class="hero-button">
+                            <a href="#booking_services" class="btn"><ion-icon name="browsers-sharp"
+                                    class="booking_icon"></ion-icon>Book
+                                a service today!</a>
+                        </div>
+                    </div>
+
+                    <div class="right_hero">
+                        <img src="https://i.pinimg.com/736x/e4/b1/ae/e4b1ae6126d895d00b238ad673d02019.jpg" alt="image"
+                            width="500">
+                    </div>
+
+                </div>
+            </div>
+            <div class="achivements">
+                <div class="container">
+                    <div class="achivement_content">
+                        <div class="achivement_text">
+                            <h2>Our Achivements</h2>
+                        </div>
+                        <ul class="achivement_list">
+                            <li>
+                                <h2>15+</h2>
+                                <p>Laundry Services</p>
+                            </li>
+                            <li>
+                                <h2>240+</h2>
+                                <p>Happy Customers</p>
+                            </li>
+                            <li>
+                                <h2>2+ Yrs</h2>
+                                <p>Experience</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="booking_services" id="booking_services">
+
+            <div class="services_left">
+                <div class="service_descp">
+                    <h3>Our Services</h3>
+                    <p>Click on the add to cart button to add the services to your cart</p>
+                </div>
+                <div class="services">
+                    <div class="service_row" data-name="Dry Cleaning" data-price="2.99">
+
+                        <div class="service_info">
+
+                            <img class="service_item" src="icons/dry_cleaning.svg" alt="Dry Cleaning">
+                            <div class="name_charge">
+                                <span class="service_name">
+                                    Dry Cleaning &mdash;
+                                </span>
+
+                                <span class="service_charge">
+                                    $2.99
+                                </span>
+                            </div>
+
+                        </div>
+
+                        <div class="service_controls">
+                            <button class="add_btn">
+                                Add Item
+                                <img class="add_item" src="icons/plus.svg" alt="Add">
+                            </button>
+
+                            <div class="quantity_box hidden">
+
+                                <button class="minus_btn">-</button>
+
+                                <input type="text" class="quantity_input" value="1" min="0">
+
+                                <button class="plus_btn">+</button>
+
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="service_row" data-name="Wash & Fold" data-price="1.49">
+
+                        <div class="service_info">
+
+                            <img class="service_item" src="icons/wash_fold.svg" alt="Wash">
+                            <div class="name_charge">
+                                <span class="service_name">
+                                    Wash & Fold &mdash;
+                                </span>
+
+                                <span class="service_charge">
+                                    $1.49
+                                </span>
+                            </div>
+
+
+                        </div>
+                        <div class="service_controls">
+                            <button class="add_btn">
+                                Add Item
+                                <img class="add_item" src="icons/plus.svg" alt="Add">
+                            </button>
+                            <div class="quantity_box hidden">
+
+                                <button class="minus_btn">-</button>
+
+                                <input type="text" class="quantity_input" value="1" min="0">
+
+                                <button class="plus_btn">+</button>
+
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="service_row" data-name="Ironing" data-price="0.50">
+
+                        <div class="service_info">
+
+                            <img class="service_item" src="icons/ironing.svg" alt="Ironing">
+                            <div class="name_charge">
+                                <span class="service_name">
+                                    Ironing &mdash;
+                                </span>
+
+                                <span class="service_charge">
+                                    $0.50
+                                </span>
+                            </div>
+
+
+                        </div>
+
+                        <div class="service_controls">
+                            <button class="add_btn">
+                                Add Item
+                                <img class="add_item" src="icons/plus.svg" alt="Add">
+                            </button>
+                            <div class="quantity_box hidden">
+
+                                <button class="minus_btn">-</button>
+
+                                <input type="text" class="quantity_input" value="1" min="0">
+
+                                <button class="plus_btn">+</button>
+
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="service_row" data-name="Stain Removal" data-price="4.99">
+
+                        <div class="service_info">
+
+                            <img class="service_item" src="icons/stain_removal.svg" alt="Stain">
+                            <div class="name_charge">
+                                <span class="service_name">
+                                    Stain Removal &mdash;
+                                </span>
+
+                                <span class="service_charge">
+                                    $4.99
+                                </span>
+                            </div>
+
+
+                        </div>
+
+                        <div class="service_controls">
+                            <button class="add_btn">
+                                Add Item
+                                <img class="add_item" src="icons/plus.svg" alt="Add">
+                            </button>
+                            <div class="quantity_box hidden">
+
+                                <button class="minus_btn">-</button>
+
+                                <input type="text" class="quantity_input" value="1" min="0">
+
+                                <button class="plus_btn">+</button>
+
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="service_row" data-name="Leather & Suede Cleanign" data-price="10.99">
+
+                        <div class="service_info">
+
+                            <img class="service_item" src="icons/leather.svg" alt="Leather">
+                            <div class="name_charge">
+                                <span class="service_name">
+                                    Leather & Suede Cleaning &mdash;
+                                </span>
+
+                                <span class="service_charge">
+                                    $10.99
+                                </span>
+                            </div>
+
+
+                        </div>
+
+                        <div class="service_controls">
+                            <button class="add_btn">
+                                Add Item
+                                <img class="add_item" src="icons/plus.svg" alt="Add">
+                            </button>
+                            <div class="quantity_box hidden">
+
+                                <button class="minus_btn">-</button>
+
+                                <input type="text" class="quantity_input" value="1" min="0">
+
+                                <button class="plus_btn">+</button>
+
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="service_row" data-name="Wedding Dress Cleanign" data-price="28.99">
+
+                        <div class="service_info">
+
+                            <img class="service_item" src="icons/wedding_dress.svg" alt="Wedding Dress">
+                            <div class="name_charge">
+                                <span class="service_name">
+                                    Wedding Dress Cleaning &mdash;
+                                </span>
+
+                                <span class="service_charge">
+                                    $28.99
+                                </span>
+                            </div>
+
+
+                        </div>
+
+                        <div class="service_controls">
+                            <button class="add_btn">
+                                Add Item
+                                <img class="add_item" src="icons/plus.svg" alt="Add">
+                            </button>
+                            <div class="quantity_box hidden">
+
+                                <button class="minus_btn">-</button>
+
+                                <input type="text" class="quantity_input" value="1" min="0">
+
+                                <button class="plus_btn">+</button>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="info">
+
+                    <img class="info_img" src="icons/info.svg" alt="info_icon">
+
+                    <span class="info_txt">
+                        Add the items to the cart and book now
+                    </span>
+
+                </div>
+
+            </div>
+
+            <div class="services_right">
+
+                <div class="items_added">
+
+                    <h3>Added Items</h3>
+
+                    <div class="heading">
+                        <span class="serial_num">S.No</span>
+                        <span class="service_name">Service Name</span>
+                        <span class="service_price">Price</span>
+                    </div>
+
+                    <div class="items_content">
+                        <svg class="empty_cart" xmlns="http://www.w3.org/2000/svg" width="50" height="50"
+                            viewBox="0 0 24 24" fill="none">
+
+                            <!-- Circle -->
+                            <circle cx="12" cy="12" r="8" stroke="rgb(77, 79, 85)" stroke-width="1.7" />
+
+                            <!-- Dot -->
+                            <circle cx="12" cy="8" r="0.9" fill="rgb(77, 79, 85)" />
+
+                            <!-- i line -->
+                            <line x1="12" y1="11" x2="12" y2="16" stroke="rgb(77, 79, 85)" stroke-width="1.4"
+                                stroke-linecap="round" />
+
+                        </svg>
+                        <span class="line-1">No Items Added</span>
+                        <span class="line-2">Add items to the cart from the services bar</span>
+
+
+                        <div class="cart_items">
+
+                        </div>
+                    </div>
+
+                    <div class="amount">
+                        <span class="total_amount">Total Amount</span>
+                        <span class="amount_in_dollars">$ 0</span>
+                    </div>
+
+                </div>
+
+                <form action="#" class="booking_form" novalidate>
+                    <h3 class="form_heading">Book Now</h3>
+                    <label class="details" for="name">Full Name
+                        <input id="name" type="text" placeholder="John Doe">
+                        <span class="error hidden">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24"
+                                fill="none">
+
+                                <!-- Circle -->
+                                <circle cx="12" cy="12" r="9" stroke="rgba(250, 50, 50, 0.77)" stroke-width="1.7" />
+
+                                <!-- Dot -->
+                                <circle cx="12" cy="8" r="1.2" fill="rgba(250, 50, 50, 0.77)" />
+
+                                <!-- i line -->
+                                <line x1="12" y1="11" x2="12" y2="16" stroke="rgba(250, 50, 50, 0.77)"
+                                    stroke-width="1.4" stroke-linecap="round" />
+
+                            </svg>Please enter a proper name
+                        </span>
+                    </label>
+                    <div class="half_inputs">
+                        <label class="details" for="email">Email ID
+                            <input id="email" type="email" placeholder="mailid@gmail.com" novalidate>
+                            <span class="error hidden">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24"
+                                    fill="none">
+
+                                    <!-- Circle -->
+                                    <circle cx="12" cy="12" r="9" stroke="rgba(250, 50, 50, 0.77)" stroke-width="1.7" />
+
+                                    <!-- Dot -->
+                                    <circle cx="12" cy="8" r="1.2" fill="rgba(250, 50, 50, 0.77)" />
+
+                                    <!-- i line -->
+                                    <line x1="12" y1="11" x2="12" y2="16" stroke="rgba(250, 50, 50, 0.77)"
+                                        stroke-width="1.4" stroke-linecap="round" />
+
+                                </svg>Please enter a valid email address
+                            </span>
+                        </label>
+
+                        <label class="details" for="phone">Phone Number
+                            <input id="phone" type="tel" maxlength="10" minlength="10" placeholder="0123456789"
+                                novalidate>
+                            <span class="error hidden">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24"
+                                    fill="none">
+
+                                    <!-- Circle -->
+                                    <circle cx="12" cy="12" r="9" stroke="rgba(250, 50, 50, 0.77)" stroke-width="1.7" />
+
+                                    <!-- Dot -->
+                                    <circle cx="12" cy="8" r="1.2" fill="rgba(250, 50, 50, 0.77)" />
+
+                                    <!-- i line -->
+                                    <line x1="12" y1="11" x2="12" y2="16" stroke="rgba(250, 50, 50, 0.77)"
+                                        stroke-width="1.4" stroke-linecap="round" />
+
+                                </svg>Please enter a valid phone number
+                            </span>
+                        </label>
+                    </div>
+
+                    <button class="submit">Book Now</button>
+                    <span class="successful hidden">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none">
+
+                            <!-- Circle -->
+                            <circle cx="12" cy="12" r="9" stroke="rgba(14, 225, 11, 0.974)" stroke-width="1.7" />
+
+                            <!-- Dot -->
+                            <circle cx="12" cy="8" r="1.2" fill="rgba(14, 225, 11, 0.974)" />
+
+                            <!-- i line -->
+                            <line x1="12" y1="11" x2="12" y2="16" stroke="rgba(14, 225, 11, 0.974)" stroke-width="1.4"
+                                stroke-linecap="round" />
+
+                        </svg>Email has been sent successfully
+                    </span>
+                </form>
+            </div>
+
+        </section>
+
+        <section class="quality_descp">
+
+            <div class="quality">
+                <img width="100" height="100" src="https://img.icons8.com/ios/50/washing-machine.png"
+                    alt="washing-machine" />
+                <h3>Premium Services</h3>
+                <p>Elevate your wardrobe with our meticulous dry cleaning, ensuring garments look and feel as good as
+                    new</p>
+            </div>
+            <div class="quality">
+                <img width="100" height="100" src="https://img.icons8.com/glyph-neue/64/technical-support.png"
+                    alt="technical-support" />
+                <h3>Quick Support</h3>
+                <p>We're committed to providing prompt solutions to ensure your experience is smooth and worry-free</p>
+            </div>
+            <div class="quality">
+                <img width="100" height="100"
+                    src="https://img.icons8.com/ios-filled/50/motorcycle-delivery-single-box.png"
+                    alt="motorcycle-delivery-single-box" />
+                <h3>Hassle Free Delivery</h3>
+                <p>Enjoy seamless service with our convenient pickup and delivery options, tailored to your schedule</p>
+            </div>
+            <div class="quality">
+                <img width="100" height="100" src="https://img.icons8.com/bubbles/100/receive-cash.png"
+                    alt="receive-cash" />
+                <h3>Affordable Prices</h3>
+                <p>Experience exceptional care without breaking your bank &mdash; our affordable prices make laundry day
+                    stress-free</p>
+            </div>
+
+        </section>
+
+        <section class="newslet_subs">
+            <div class="subscribe">Subscribe to our newsletter.</div>
+            <form class="credentials">
+                <div class="together_subscribe_info">
+                    <div class="newsletter_name">
+                        <input type="text" class="news_name" id="news_name" placeholder="Full Name">
+                        <span class="error hidden">Please enter a proper name</span>
+                    </div>
+
+                    <div class="newsletter_email">
+                        <input type="email" class="news_email" id="news_email" placeholder="Email">
+                        <span class="error hidden">Please enter a proper email</span>
+                    </div>
+
+                </div>
+                <button class="subscribe_btn">Subscribe</button>
+                <span class="subscription_successful hidden">
+                    Subscribed successfully!
+                </span>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="about">
+            <h2>Logo</h2>
+            <h5>About Us</h5>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam, dolorem.</p>
+        </div>
+        <div class="quick_links">
+            <h3>Important Links</h3>
+            <ul>
+                <li>About Us</li>
+                <li>Contact Us</li>
+                <li>Privacy Policy</li>
+                <li>Terms of Use</li>
+                <li>Refund Policy</li>
+            </ul>
+        </div>
+        <div class="contact">
+            <h3>Contact</h3>
+            <ul>
+                <li>laundrymart@gmail.com</li>
+                <li>+91 01234 56789</li>
+            </ul>
+        </div>
+        <div class="socials">
+            <h3>Follow Us</h3>
+            <ul>
+                <li class="instagram"><ion-icon name="logo-instagram"></ion-icon></li>
+                <li class="facebook"><ion-icon name="logo-facebook"></ion-icon></li>
+                <li class="twitter"><ion-icon name="logo-twitter"></ion-icon></li>
+                <li class="youtube"><ion-icon name="logo-youtube"></ion-icon></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="script.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+
+</html>

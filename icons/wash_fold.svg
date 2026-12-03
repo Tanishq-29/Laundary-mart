@@ -1,0 +1,51 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" stroke="#111111" stroke-width="3">
+
+  <!-- Basket Rim -->
+  <rect x="15" y="159" width="482" height="48" rx="24" fill="#b05f7b"/>
+
+  <!-- Basket Body -->
+  <path d="M45 207
+           L92 446
+           Q100 492 145 492
+           L367 492
+           Q412 492 420 446
+           L467 207
+           Z"
+        fill="#dd6d87"/>
+
+  <!-- Left Basket Shadow -->
+  <path d="M45 207
+           L92 446
+           Q100 492 145 492
+           L176 492
+           Q131 492 123 446
+           L76 207
+           Z"
+        fill="#c85b78"/>
+
+  <!-- Handle Detail -->
+  <rect x="196" y="245" width="118" height="40" rx="18" fill="#b05f7b"/>
+
+  <!-- Towel -->
+  <rect x="86" y="147" width="92" height="122" rx="8" fill="#e7c97a"/>
+
+  <!-- Towel Bottom -->
+  <rect x="86" y="269" width="92" height="31" fill="#b89b62"/>
+
+  <!-- Blue Cloth -->
+  <rect x="129" y="53" width="259" height="106" rx="53" fill="#5f9bd8"/>
+
+  <!-- Blue Cloth Highlight -->
+  <rect x="168" y="110" width="157" height="10" rx="5" fill="#4b88c4"/>
+
+  <!-- Left Foam -->
+  <circle cx="96" cy="92" r="36" fill="#97c5db"/>
+  <circle cx="138" cy="92" r="30" fill="#97c5db"/>
+  <circle cx="78" cy="124" r="24" fill="#97c5db"/>
+  <circle cx="60" cy="143" r="24" fill="#97c5db"/>
+
+  <!-- Right Foam -->
+  <circle cx="383" cy="142" r="26" fill="#97c5db"/>
+  <circle cx="427" cy="126" r="54" fill="#97c5db"/>
+
+</svg>

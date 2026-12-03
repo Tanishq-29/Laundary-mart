@@ -1,0 +1,115 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Outer Circle -->
+  <circle cx="256" cy="256" r="210" fill="#d7e1e8" stroke="#0f8db8" stroke-width="12"/>
+
+  <!-- Inner Water Circle -->
+  <circle cx="240" cy="270" r="145" fill="#8ec7dd"/>
+
+  <!-- Cloth -->
+  <path d="M154 240
+           Q220 170 312 145
+           L360 225
+           Q316 275 235 300
+           Z"
+        fill="#dbe7ed"/>
+
+  <!-- Cloth Shadow -->
+  <path d="M154 240
+           Q220 170 312 145
+           L327 170
+           Q255 215 192 265
+           Z"
+        fill="#c8d8e2"/>
+
+  <!-- Foam Shape -->
+  <path d="M110 160
+           Q90 135 105 118
+           Q123 100 140 118
+           Q148 132 160 120
+           Q176 103 193 118
+           Q205 130 197 145
+           Q186 164 198 175
+           Q218 195 208 218
+           Q195 240 170 230
+           Q150 220 145 238
+           Q137 260 110 255
+           Q80 248 85 220
+           Q90 198 73 195
+           Q45 188 49 160
+           Q54 137 78 141
+           Q98 145 110 160"
+        fill="#d7e1e8"
+        stroke="#0f8db8"
+        stroke-width="12"/>
+
+  <!-- Hand -->
+  <path d="M270 230
+           Q255 205 275 193
+           Q295 180 308 200
+           L320 220
+
+           Q305 190 325 178
+           Q346 165 358 188
+           L372 213
+
+           Q360 182 380 171
+           Q401 160 412 182
+           L433 225
+
+           Q450 250 458 290
+           Q468 340 470 347
+           Q473 360 485 382
+           L438 423
+
+           Q420 390 398 382
+           Q362 370 335 345
+           Q305 318 262 325
+           Q242 328 245 307
+           Q248 285 268 289
+           L293 293
+
+           L255 230"
+        fill="#d7e1e8"
+        stroke="#0f8db8"
+        stroke-width="12"
+        stroke-linejoin="round"/>
+
+  <!-- Fingers -->
+  <line x1="286" y1="214" x2="318" y2="271"
+        stroke="#0f8db8"
+        stroke-width="12"
+        stroke-linecap="round"/>
+
+  <line x1="330" y1="198" x2="355" y2="257"
+        stroke="#0f8db8"
+        stroke-width="12"
+        stroke-linecap="round"/>
+
+  <line x1="372" y1="208" x2="392" y2="258"
+        stroke="#0f8db8"
+        stroke-width="12"
+        stroke-linecap="round"/>
+
+  <!-- Sleeve -->
+  <path d="M438 423
+           L485 395
+           Q495 390 501 402
+           L510 420
+           Q515 432 505 438
+           L457 466
+           Q447 472 440 460
+           L430 442
+           Q425 430 438 423"
+        fill="#8ec7dd"
+        stroke="#0f8db8"
+        stroke-width="10"/>
+
+  <!-- Sleeve Highlight -->
+  <path d="M455 405
+           L492 430"
+        stroke="#d7e1e8"
+        stroke-width="12"
+        stroke-linecap="round"/>
+
+</svg>
