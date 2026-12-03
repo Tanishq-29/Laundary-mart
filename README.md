@@ -2,6 +2,11 @@
 
 A responsive laundry service website that allows users to explore laundry services, select items, calculate the total cost, and submit booking requests through an interactive interface.
 
+## Overview
+
+Laundry Mart is a front-end laundry service website that allows users to browse available laundry services, select services, manage quantities through a cart, and submit booking requests.
+The website includes input validation and EmailJS integration to handle booking submissions.
+
 ## Features
 
 - **Service Selection:** Browse and add different laundry services to the cart.
@@ -25,16 +30,15 @@ A responsive laundry service website that allows users to explore laundry servic
 Laundary-mart/
 │
 ├── icons/
-│   ├── dry_cleaning.svg
-│   ├── wash_fold.svg
-│   ├── ironing.svg
-│   └── ...
 │
 ├── index.html
 ├── styles.css
 ├── script.js
 └── README.md
 ```
+
+## Live Demo
+https://full-laundry-mart.netlify.app/ 
 
 ## Getting Started
 
